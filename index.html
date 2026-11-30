@@ -6,16 +6,18 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Lake-View Vacation House for Sale · Tagaytay City</title>
 <meta name="description" content="A fully furnished three-level vacation house with a roof deck, on a 1,171 sqm fenced lot with hill and lake views in Tagaytay City.">
-<meta name="theme-color" content="#0e3a52">
+<meta name="theme-color" content="#f6f0e4">
+<link rel="preload" as="image" href="assets/img/19-view-from-balcony.jpg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <a class="skip" href="#walk">Skip to the walkthrough</a>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
 
 <header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark" aria-hidden="true"></span><span>Lake-View House <em>Tagaytay</em></span></a>
   <nav class="nav-links" aria-label="Sections">
-    <a href="#walk">Walk the house</a><a href="#views">Views</a><a href="#inside">Inside</a><a href="#outdoors">Outdoors</a><a href="#details">Details</a><a href="#film">Film</a><a href="#gallery">Gallery</a>
+    <a href="#views">Views</a><a href="#walk">Walk the house</a><a href="#inside">Inside</a><a href="#outdoors">Outdoors</a><a href="#details">Details</a><a href="#film">Film</a><a href="#gallery">Gallery</a>
   </nav>
   <a class="nav-cta" href="#contact">Book a viewing</a>
 </header>
@@ -23,60 +25,83 @@
 <main id="top">
 <!-- HERO -->
 <section class="hero" aria-label="Lake-view vacation house for sale in Tagaytay City">
-  <div class="hero-slides" aria-hidden="true">
-    <img class="on" src="assets/img/01-aerial-view-hills-and-lake.jpg" alt="">
-    <img data-src="assets/img/19-view-from-balcony.jpg" alt="">
-    <img data-src="assets/img/02-aerial-house-and-neighborhood.jpg" alt="">
-    <img data-src="assets/img/31-aerial-lake-view.jpg" alt="">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-still" src="assets/img/19-view-from-balcony.jpg" srcset="assets/img/sm/19-view-from-balcony.jpg 800w, assets/img/19-view-from-balcony.jpg 1600w" sizes="100vw" alt="" fetchpriority="high">
+    <video class="hero-video" id="heroVideo" muted playsinline loop preload="none" data-land="assets/motion/hero-16x9.mp4"></video>
+    <div class="hero-shade"></div>
+    <div class="grain"></div>
   </div>
-  <div class="hero-shade" aria-hidden="true"></div>
   <div class="hero-copy">
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>For sale · Tagaytay City</p>
-    <h1>A house above the trees, <em>with the lake in view.</em></h1>
+    <h1><span class="ln"><span>A house above the trees,</span></span> <span class="ln"><span><em>with the lake in view.</em></span></span></h1>
     <p class="hero-sub">Three levels and a roof deck, sold fully furnished, on a 1,171&nbsp;sqm fenced lot with a fruit-tree garden.</p>
-    <p class="hero-price"><span class="reduced">Price reduced</span><span class="was">Was <s>₱120,000,000</s></span><span class="nowp">Now <b>₱98,000,000</b></span></p>
-    <div class="hero-actions">
-      <a class="btn btn-sun" href="#walk"><span class="play" aria-hidden="true"></span>Walk the house</a>
-      <a class="btn btn-glass" href="viber://chat?number=%2B639276252512">Message Violeta on Viber</a>
-    </div>
   </div>
-  <a class="scroll-cue" href="#specs" aria-label="Scroll to the details"><span></span></a>
+  <a class="scroll-cue" href="#specs" aria-label="Scroll to the price and details"><span>Scroll</span><i></i></a>
 </section>
 
-<!-- SPECS -->
-<section class="specs" id="specs" aria-label="Key facts">
-  <ul class="spec-grid">
-    <li class="c-lake"><b>1,171<small> sqm</small></b><span>Fully fenced lot</span></li>
-    <li class="c-green"><b>3<small> levels</small></b><span>plus a roof deck</span></li>
-    <li class="c-terra"><b>5</b><span>Bedrooms</span></li>
-    <li class="c-sun"><b>5<small> + powder</small></b><span>Bathrooms</span></li>
-    <li class="c-sky"><b>3</b><span>Kitchens</span></li>
-    <li class="c-leaf"><b>Fully</b><span>Furnished</span></li>
-    <li class="c-ink"><b>TCT</b><span>Title</span></li>
-    <li class="c-price"><span class="reduced">Price reduced</span><span class="was">Was <s>₱120,000,000</s></span><b><small>Now </small>₱98,000,000</b></li>
-  </ul>
+<!-- PRICE + SPECS -->
+<section class="hero-panel" id="specs" aria-label="Price and key facts">
+  <div class="wrap hp-in">
+    <p class="hero-price"><span class="reduced">Price reduced</span><span class="was">Was <s>₱120,000,000</s></span><span class="nowp">Now <b>₱98,000,000</b></span></p>
+    <span class="rule" aria-hidden="true"></span>
+    <ul class="spec-row">
+      <li>1,171 sqm fenced lot</li><li>3 levels + roof deck</li><li>5 bedrooms</li><li>5 baths + powder</li><li>3 kitchens</li><li>Fully furnished</li><li>TCT</li>
+    </ul>
+    <div class="hero-actions">
+      <a class="btn btn-viber mag" href="viber://chat?number=%2B639276252512"><svg class="vib" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c-4.9 0-8.4 1.6-8.4 7.5 0 3.3 1.1 5.3 2.9 6.3v3.9l3-2.6c.8.1 1.6.2 2.5.2 4.9 0 8.4-1.6 8.4-7.8 0-5.9-3.5-7.5-8.4-7.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.3 7.3c.3-.3.8-.3 1 .1l.8 1.3c.2.3.1.7-.1.9l-.5.4c.4 1 1.2 1.8 2.2 2.3l.4-.5c.2-.3.6-.3.9-.1l1.3.8c.4.2.4.7.1 1-.6.7-1.4 1-2.2.7-1.9-.7-3.4-2.2-4.1-4.1-.3-.8 0-1.6.2-2.8z" fill="currentColor"/><path d="M13.1 6.1c1.9.2 3.2 1.5 3.4 3.4M13.1 7.8c.9.1 1.5.7 1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg> Message Violeta on Viber</a>
+      <a class="btn btn-line mag" href="#walk"><span class="play" aria-hidden="true"></span>Walk the house</a>
+    </div>
+  </div>
 </section>
 
 <!-- INTRO -->
 <section class="intro wrap" aria-labelledby="intro-h">
-  <div class="intro-text reveal">
-    <p class="kicker">The house</p>
-    <h2 id="intro-h">Wake up above the treeline.</h2>
-    <p class="lede">A Tagaytay City vacation house with wide views over the hills and the lake below. Glass doors, balconies and a roof deck all face the view, and the garden slopes down past banana and mango trees.</p>
-    <p>There's room for the whole family: five bedrooms, a lower level with its own family area and kitchen, and separate quarters for a caretaker, staff and a driver.</p>
+  <div class="intro-text">
+    <p class="kicker reveal"><span class="num">01</span>The house</p>
+    <h2 id="intro-h" class="split">Wake up above the treeline.</h2>
+    <p class="lede reveal">A Tagaytay City vacation house with wide views over the hills and the lake below. Glass doors, balconies and a roof deck all face the view, and the garden slopes down past banana and mango trees.</p>
+    <p class="reveal">There's room for the whole family: five bedrooms, a lower level with its own family area and kitchen, and separate quarters for a caretaker, staff and a driver.</p>
   </div>
-  <figure class="intro-fig reveal">
-    <img loading="lazy" src="assets/img/10-living-room.jpg" srcset="assets/img/sm/10-living-room.jpg 800w, assets/img/10-living-room.jpg 1600w" sizes="(min-width: 900px) 55vw, 100vw" alt="Living room with floor-to-ceiling glass doors opening to the balcony">
-    <figcaption>Living room, main level</figcaption>
-  </figure>
+  <div class="twoup">
+    <figure class="wipe">
+      <img loading="lazy" src="assets/img/10-living-room.jpg" srcset="assets/img/sm/10-living-room.jpg 800w, assets/img/10-living-room.jpg 1600w" sizes="(min-width: 900px) 46vw, 100vw" alt="Living room with floor-to-ceiling glass doors opening to the balcony">
+      <figcaption>Living room, main level</figcaption>
+    </figure>
+    <figure class="wipe">
+      <img loading="lazy" src="assets/img/15-master-bedroom.jpg" srcset="assets/img/sm/15-master-bedroom.jpg 800w, assets/img/15-master-bedroom.jpg 1600w" sizes="(min-width: 900px) 46vw, 100vw" alt="Master bedroom with sliding glass doors to its balcony">
+      <figcaption>Master bedroom</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- VIEWS (pinned) -->
+<section class="views" id="views" aria-labelledby="views-h">
+  <div class="views-pin" id="viewsPin">
+    <div class="views-stage">
+      <div class="views-frame">
+        <img loading="lazy" src="assets/img/19-view-from-balcony.jpg" srcset="assets/img/sm/19-view-from-balcony.jpg 800w, assets/img/19-view-from-balcony.jpg 1600w" sizes="100vw" alt="Hills and the lake seen from the balcony">
+      </div>
+      <div class="views-shade" aria-hidden="true"></div>
+      <div class="views-copy">
+        <p class="kicker kicker-light"><span class="num">02</span>The views</p>
+        <h2 id="views-h"><span class="vl vl1">Hills in front.</span> <span class="vl vl2"><em>The lake beyond.</em></span></h2>
+        <p class="vl vl3">From the balconies, the roof deck and the family level below.</p>
+      </div>
+    </div>
+  </div>
+  <div class="views-row wrap">
+    <figure class="reveal" data-speed="0.06"><img loading="lazy" src="assets/img/sm/08-view-from-roof-deck.jpg" alt="Hills and lake from the roof deck"><figcaption><b>From the roof deck</b></figcaption></figure>
+    <figure class="reveal" data-speed="-0.05"><img loading="lazy" src="assets/img/sm/31-aerial-lake-view.jpg" alt="Drone view toward the lake"><figcaption><b>Toward the lake</b></figcaption></figure>
+    <figure class="reveal" data-speed="0.08"><img loading="lazy" src="assets/img/sm/21-family-area-lower-level.jpg" alt="Lower-level family area with glass doors facing the view"><figcaption><b>From the family level</b></figcaption></figure>
+  </div>
 </section>
 
 <!-- MAP OF THE LOT -->
 <section class="lot" aria-labelledby="lot-h">
-  <div class="wrap lot-head reveal">
-    <p class="kicker">Find your way around</p>
-    <h2 id="lot-h">The lot, from the drone.</h2>
-    <p>Tap a marker to jump into that part of the walkthrough.</p>
+  <div class="wrap lot-head">
+    <p class="kicker reveal"><span class="num">03</span>Find your way around</p>
+    <h2 id="lot-h" class="split">The lot, from the drone.</h2>
+    <p class="reveal">Tap a marker to jump into that part of the walkthrough.</p>
   </div>
   <div class="lot-map wrap reveal">
     <div class="lot-frame">
@@ -97,17 +122,19 @@
 <section class="walk" id="walk" aria-labelledby="walk-h">
   <div class="wrap walk-head">
     <div>
-      <p class="kicker kicker-light">Virtual walkthrough</p>
-      <h2 id="walk-h">Walk the house.</h2>
+      <p class="kicker kicker-light reveal"><span class="num">04</span>Virtual walkthrough</p>
+      <h2 id="walk-h" class="split">Walk the house.</h2>
     </div>
-    <p class="walk-how">Eight stops, 31 frames from the property's own video tour. Tap the right side to go forward, the left side to go back, or let it play.</p>
+    <p class="walk-how reveal">Eight stops, 31 frames from the property's own video tour. Tap the right side to go forward, the left side to go back, or let it play.</p>
   </div>
   <div class="tour" id="tour" tabindex="0" role="region" aria-roledescription="slideshow" aria-label="Walkthrough of the house">
-    <div class="tour-rail" id="tourRail" aria-hidden="true"></div>
     <div class="tour-stage" id="tourStage">
       <img class="tour-img on" id="tourA" alt="">
       <img class="tour-img" id="tourB" alt="">
+      <video class="tour-vid" id="tourV" muted playsinline loop preload="none" aria-hidden="true"></video>
       <div class="tour-shade" aria-hidden="true"></div>
+      <div class="tour-rail" id="tourRail" aria-hidden="true"></div>
+      <p class="tour-big" id="tourBig" aria-hidden="true">01</p>
       <button class="tour-hit prev" id="tourPrevHit" aria-label="Previous frame"></button>
       <button class="tour-hit next" id="tourNextHit" aria-label="Next frame"></button>
       <div class="tour-cap" aria-live="polite">
@@ -123,89 +150,78 @@
       </div>
     </div>
     <div class="tour-chapters" id="tourChapters" role="tablist" aria-label="Walkthrough stops"></div>
-  </div>
-</section>
-
-<!-- VIEWS -->
-<section class="views" id="views" aria-labelledby="views-h">
-  <div class="views-hero">
-    <img class="parallax" loading="lazy" src="assets/img/19-view-from-balcony.jpg" srcset="assets/img/sm/19-view-from-balcony.jpg 800w, assets/img/19-view-from-balcony.jpg 1600w" sizes="100vw" alt="Hills and the lake seen from the balcony">
-    <div class="views-copy reveal">
-      <p class="kicker kicker-light">The views</p>
-      <h2 id="views-h">Hills in front. <em>The lake beyond.</em></h2>
-      <p>From the balconies, the roof deck and the family level below.</p>
-    </div>
-  </div>
-  <div class="views-row wrap">
-    <figure class="reveal"><img loading="lazy" src="assets/img/sm/08-view-from-roof-deck.jpg" alt="Hills and lake from the roof deck"><figcaption><b>From the roof deck</b></figcaption></figure>
-    <figure class="reveal"><img loading="lazy" src="assets/img/sm/31-aerial-lake-view.jpg" alt="Drone view toward the lake"><figcaption><b>Toward the lake</b></figcaption></figure>
-    <figure class="reveal"><img loading="lazy" src="assets/img/sm/21-family-area-lower-level.jpg" alt="Lower-level family area with glass doors facing the view"><figcaption><b>From the family level</b></figcaption></figure>
+    <div class="tour-strip" id="tourStrip" aria-label="All 31 frames"></div>
   </div>
 </section>
 
 <!-- INSIDE -->
 <section class="inside" id="inside" aria-labelledby="inside-h">
-  <div class="wrap section-head reveal">
-    <p class="kicker">Inside the house</p>
-    <h2 id="inside-h">Room by room.</h2>
+  <div class="wrap section-head">
+    <p class="kicker reveal"><span class="num">05</span>Inside the house</p>
+    <h2 id="inside-h" class="split">Room by room.</h2>
   </div>
 
-  <article class="room wrap reveal">
-    <div class="room-media m-2">
-      <img loading="lazy" class="big" src="assets/img/11-living-dining-kitchen.jpg" srcset="assets/img/sm/11-living-dining-kitchen.jpg 800w, assets/img/11-living-dining-kitchen.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" alt="Open living, dining and kitchen">
-      <img loading="lazy" src="assets/img/sm/12-dining-and-kitchen.jpg" alt="Dining set with the kitchen beyond">
+  <article class="room wrap">
+    <div class="room-media">
+      <div class="room-big wipe"><video class="clip" muted playsinline loop preload="none" poster="assets/img/11-living-dining-kitchen.jpg" data-src="assets/motion/11-living-dining-kitchen.mp4" aria-label="Open living, dining and kitchen"></video></div>
+      <img loading="lazy" class="room-small reveal" data-speed="-0.1" src="assets/img/sm/12-dining-and-kitchen.jpg" alt="Dining set with the kitchen beyond">
     </div>
-    <div class="room-text">
+    <div class="room-text reveal">
+      <p class="room-n" aria-hidden="true">01</p>
       <p class="tag t-lake">Main level</p>
       <h3>Living and dining</h3>
       <p>Floor-to-ceiling sliding glass doors, with screens, open the living room to a long balcony under an awning. The dining area seats six, and the space is air-conditioned.</p>
     </div>
   </article>
 
-  <article class="room wrap flip reveal">
-    <div class="room-media m-2">
-      <img loading="lazy" class="big" src="assets/img/13-kitchen-l-counter.jpg" srcset="assets/img/sm/13-kitchen-l-counter.jpg 800w, assets/img/13-kitchen-l-counter.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" alt="Main kitchen with L-shaped counter, oven and sink">
-      <img loading="lazy" src="assets/img/sm/14-dining-area-and-hall-doors.jpg" alt="Dining area, hall doors and double-door refrigerator">
+  <article class="room wrap flip">
+    <div class="room-media">
+      <div class="room-big wipe"><video class="clip" muted playsinline loop preload="none" poster="assets/img/13-kitchen-l-counter.jpg" data-src="assets/motion/13-kitchen-l-counter.mp4" aria-label="Main kitchen with L-shaped counter, oven and sink"></video></div>
+      <img loading="lazy" class="room-small reveal" data-speed="-0.1" src="assets/img/sm/14-dining-area-and-hall-doors.jpg" alt="Dining area, hall doors and double-door refrigerator">
     </div>
-    <div class="room-text">
+    <div class="room-text reveal">
+      <p class="room-n" aria-hidden="true">02</p>
       <p class="tag t-terra">Three kitchens</p>
       <h3>Kitchens</h3>
       <p>The main kitchen has an L-shaped counter, oven and sink, with a double-door refrigerator by the dining area. The lower level has a kitchen of its own, and there are three kitchens in all.</p>
     </div>
   </article>
 
-  <article class="room wrap reveal">
-    <div class="room-media m-2">
-      <img loading="lazy" class="big" src="assets/img/15-master-bedroom.jpg" srcset="assets/img/sm/15-master-bedroom.jpg 800w, assets/img/15-master-bedroom.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" alt="Master bedroom with sliding glass doors to its balcony">
-      <img loading="lazy" src="assets/img/sm/16-master-bedroom-alt.jpg" alt="Master bedroom, wider view">
+  <article class="room wrap">
+    <div class="room-media">
+      <div class="room-big wipe"><video class="clip" muted playsinline loop preload="none" poster="assets/img/15-master-bedroom.jpg" data-src="assets/motion/15-master-bedroom.mp4" aria-label="Master bedroom with sliding glass doors to its balcony"></video></div>
+      <img loading="lazy" class="room-small reveal" data-speed="-0.1" src="assets/img/sm/16-master-bedroom-alt.jpg" alt="Master bedroom, wider view">
     </div>
-    <div class="room-text">
+    <div class="room-text reveal">
+      <p class="room-n" aria-hidden="true">03</p>
       <p class="tag t-sun">Master suite</p>
       <h3>The master bedroom</h3>
       <p>Sliding glass doors with blinds open to the master's own balcony. The suite also has a smart TV, a walk-in closet, and a glass-enclosed shower with floor-to-ceiling tiles.</p>
     </div>
   </article>
 
-  <article class="room wrap flip reveal">
-    <div class="room-media m-3">
-      <img loading="lazy" class="big" src="assets/img/17-bedroom-and-ensuite-bath.jpg" srcset="assets/img/sm/17-bedroom-and-ensuite-bath.jpg 800w, assets/img/17-bedroom-and-ensuite-bath.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" alt="Bedroom with a view into its tiled bath">
-      <img loading="lazy" src="assets/img/sm/18-bedroom-2.jpg" alt="Second bedroom">
-      <img loading="lazy" src="assets/img/sm/25-additional-bedroom.jpg" alt="Additional bedroom">
+  <article class="room wrap flip">
+    <div class="room-media three">
+      <div class="room-big wipe"><video class="clip" muted playsinline loop preload="none" poster="assets/img/17-bedroom-and-ensuite-bath.jpg" data-src="assets/motion/17-bedroom-and-ensuite-bath.mp4" aria-label="Bedroom with a view into its tiled bath"></video></div>
+      <img loading="lazy" class="room-small reveal" data-speed="-0.1" src="assets/img/sm/18-bedroom-2.jpg" alt="Second bedroom">
+      <img loading="lazy" class="room-small s2 reveal" data-speed="0.08" src="assets/img/sm/25-additional-bedroom.jpg" alt="Additional bedroom">
     </div>
-    <div class="room-text">
+    <div class="room-text reveal">
+      <p class="room-n" aria-hidden="true">04</p>
       <p class="tag t-green">5 bedrooms · 5 baths + powder room</p>
       <h3>Bedrooms and baths</h3>
       <p>Five bedrooms and five bathrooms, plus a powder room for guests. Every bedroom comes furnished.</p>
     </div>
   </article>
 
-  <article class="room wrap reveal">
-    <div class="room-media m-3">
-      <img loading="lazy" class="big" src="assets/img/22-family-area-sitting-and-tv.jpg" srcset="assets/img/sm/22-family-area-sitting-and-tv.jpg 800w, assets/img/22-family-area-sitting-and-tv.jpg 1600w" sizes="(min-width: 900px) 40vw, 100vw" alt="Lower-level family area with sitting set and TV">
-      <img loading="lazy" src="assets/img/sm/23-bedroom-lower-level.jpg" alt="Lower-level bedroom">
-      <img loading="lazy" src="assets/img/sm/24-bathroom-shower-lower-level.jpg" alt="Tiled bath with glass shower on the lower level">
+  <article class="room wrap">
+    <div class="room-media three">
+      <div class="room-big wipe"><video class="clip" muted playsinline loop preload="none" poster="assets/img/22-family-area-sitting-and-tv.jpg" data-src="assets/motion/22-family-area-sitting-and-tv.mp4" aria-label="Lower-level family area with sitting set and TV"></video></div>
+      <img loading="lazy" class="room-small reveal" data-speed="-0.1" src="assets/img/sm/23-bedroom-lower-level.jpg" alt="Lower-level bedroom">
+      <img loading="lazy" class="room-small s2 reveal" data-speed="0.08" src="assets/img/sm/24-bathroom-shower-lower-level.jpg" alt="Tiled bath with glass shower on the lower level">
     </div>
-    <div class="room-text">
+    <div class="room-text reveal">
+      <p class="room-n" aria-hidden="true">05</p>
       <p class="tag t-sky">Lower level</p>
       <h3>A family floor of its own</h3>
       <p>The lower level has its own family area with a sitting set, a smart TV and a kitchen, plus a bedroom and a tiled bath with a glass shower. Guests, or a second household, get a floor of their own.</p>
@@ -223,22 +239,22 @@
 
 <!-- OUTDOORS -->
 <section class="outdoors" id="outdoors" aria-labelledby="out-h">
-  <div class="wrap section-head reveal">
-    <p class="kicker kicker-light">Outdoors</p>
-    <h2 id="out-h">A garden that grows its own fruit.</h2>
+  <div class="wrap section-head">
+    <p class="kicker kicker-sun reveal"><span class="num">06</span>Outdoors</p>
+    <h2 id="out-h" class="split">A garden that grows its own fruit.</h2>
   </div>
   <div class="mosaic wrap">
-    <figure class="a reveal"><img loading="lazy" src="assets/img/26-covered-terrace-with-plants.jpg" srcset="assets/img/sm/26-covered-terrace-with-plants.jpg 800w, assets/img/26-covered-terrace-with-plants.jpg 1600w" sizes="(min-width: 900px) 60vw, 100vw" alt="Covered terrace with palms"><figcaption>Covered terrace</figcaption></figure>
-    <figure class="b reveal"><img loading="lazy" src="assets/img/sm/28-garden-farm-fruit-trees.jpg" alt="Garden and farm slope with fruit trees"><figcaption>Garden and farm</figcaption></figure>
+    <figure class="a wipe"><video class="clip" muted playsinline loop preload="none" poster="assets/img/26-covered-terrace-with-plants.jpg" data-src="assets/motion/26-covered-terrace-with-plants.mp4" aria-label="Covered terrace with palms"></video><figcaption>Covered terrace</figcaption></figure>
+    <figure class="b reveal" data-speed="-0.06"><img loading="lazy" src="assets/img/sm/28-garden-farm-fruit-trees.jpg" alt="Garden and farm slope with fruit trees"><figcaption>Garden and farm</figcaption></figure>
     <figure class="c reveal"><img loading="lazy" src="assets/img/sm/09-roof-deck-terrace.jpg" alt="Roof deck terrace with white frame canopy"><figcaption>Roof deck</figcaption></figure>
-    <figure class="d reveal"><img loading="lazy" src="assets/img/sm/04-aerial-overhead-parking-area.jpg" alt="Turf parking area seen from above"><figcaption>Gated turf parking</figcaption></figure>
+    <figure class="d reveal" data-speed="0.05"><img loading="lazy" src="assets/img/sm/04-aerial-overhead-parking-area.jpg" alt="Turf parking area seen from above"><figcaption>Gated turf parking</figcaption></figure>
     <figure class="e reveal"><img loading="lazy" src="assets/img/sm/27-garden-terrace-view.jpg" alt="Garden plants with the house behind"><figcaption>Garden terrace</figcaption></figure>
   </div>
-  <ul class="out-list wrap reveal">
-    <li><b>1,171 sqm, fully fenced</b><span>A gated lot with a gate to the road and turf parking inside.</span></li>
-    <li><b>Roof deck and covered terrace</b><span>Two places to sit outside, both facing the view.</span></li>
-    <li><b>Garden and farm</b><span>Banana and mango trees on the slope below the house.</span></li>
-    <li><b>Balconies</b><span>A long balcony off the living room, and another off the master.</span></li>
+  <ul class="out-list wrap">
+    <li class="reveal"><b>1,171 sqm, fully fenced</b><span>A gated lot with a gate to the road and turf parking inside.</span></li>
+    <li class="reveal"><b>Roof deck and covered terrace</b><span>Two places to sit outside, both facing the view.</span></li>
+    <li class="reveal"><b>Garden and farm</b><span>Banana and mango trees on the slope below the house.</span></li>
+    <li class="reveal"><b>Balconies</b><span>A long balcony off the living room, and another off the master.</span></li>
   </ul>
 </section>
 
@@ -255,15 +271,15 @@
         <li>Stock room and service area</li>
       </ul>
     </div>
-    <img loading="lazy" src="assets/img/sm/20-exterior-balcony-side.jpg" alt="Side balcony along the red exterior wall">
+    <div class="staff-img"><img loading="lazy" src="assets/img/sm/20-exterior-balcony-side.jpg" alt="Side balcony along the red exterior wall"></div>
   </div>
 </section>
 
 <!-- DETAILS -->
 <section class="details wrap" id="details" aria-labelledby="det-h">
-  <div class="section-head reveal">
-    <p class="kicker">The details</p>
-    <h2 id="det-h">Title, viewings, location.</h2>
+  <div class="section-head">
+    <p class="kicker reveal"><span class="num">07</span>The details</p>
+    <h2 id="det-h" class="split">Title, viewings, location.</h2>
   </div>
   <div class="det-grid">
     <div class="det reveal"><span class="det-ico i-doc" aria-hidden="true"></span><h3>TCT title</h3><p>Transfer Certificate of Title, registered to a juridical owner. Owned since 2016.</p></div>
@@ -271,21 +287,22 @@
     <div class="det reveal"><span class="det-ico i-pin" aria-hidden="true"></span><h3>Location on request</h3><p>The house is in Tagaytay City. The exact location is shared after a short chat and a confirmed viewing, for the family's security.</p></div>
   </div>
   <div class="price reveal" aria-labelledby="price-h">
-    <div>
+    <img class="price-bg" loading="lazy" src="assets/img/sm/31-aerial-lake-view.jpg" alt="" aria-hidden="true">
+    <div class="price-in">
       <p class="kicker kicker-ink" id="price-h">Asking price <span class="reduced">Price reduced</span></p>
       <p class="was">Was <s>₱120,000,000</s></p>
       <p class="price-num"><span class="now">Now</span> ₱98,000,000</p>
       <p class="price-note">Sold fully furnished.</p>
     </div>
-    <a class="btn btn-ink" href="#contact">Ask about a viewing</a>
+    <a class="btn btn-ink mag" href="#contact">Ask about a viewing</a>
   </div>
 </section>
 
 <!-- FILM -->
 <section class="film" id="film" aria-labelledby="film-h">
-  <div class="wrap section-head reveal">
-    <p class="kicker kicker-light">On film</p>
-    <h2 id="film-h">Watch the tour.</h2>
+  <div class="wrap section-head">
+    <p class="kicker kicker-light reveal"><span class="num">08</span>On film</p>
+    <h2 id="film-h" class="split">Watch the tour.</h2>
   </div>
   <div class="film-grid wrap">
     <figure class="film-main reveal">
@@ -305,15 +322,19 @@
 
 <!-- GALLERY -->
 <section class="gallery wrap" id="gallery" aria-labelledby="gal-h">
-  <div class="section-head reveal">
-    <p class="kicker">Gallery</p>
-    <h2 id="gal-h">All 31 photos.</h2>
+  <div class="section-head gal-head">
+    <div>
+      <p class="kicker reveal"><span class="num">09</span>Gallery</p>
+      <h2 id="gal-h" class="split">All 31 photos.</h2>
+    </div>
+    <div class="gal-filters reveal" id="galFilters" role="group" aria-label="Filter photos"></div>
   </div>
   <div class="gal-grid" id="galGrid"></div>
 </section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact" aria-labelledby="con-h">
+  <img class="contact-bg" loading="lazy" src="assets/img/sm/08-view-from-roof-deck.jpg" alt="" aria-hidden="true">
   <div class="wrap contact-grid">
     <div class="contact-card reveal">
       <p class="kicker kicker-sun">For inquiries and private viewings</p>
@@ -322,7 +343,7 @@
         <span class="mono" aria-hidden="true">VT</span>
         <div><b>Violeta Tizon</b><span>Handling inquiries for the family</span></div>
       </div>
-      <a class="btn btn-viber" href="viber://chat?number=%2B639276252512"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>Message on Viber</a>
+      <a class="btn btn-viber mag" href="viber://chat?number=%2B639276252512"><svg class="vib" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c-4.9 0-8.4 1.6-8.4 7.5 0 3.3 1.1 5.3 2.9 6.3v3.9l3-2.6c.8.1 1.6.2 2.5.2 4.9 0 8.4-1.6 8.4-7.8 0-5.9-3.5-7.5-8.4-7.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.3 7.3c.3-.3.8-.3 1 .1l.8 1.3c.2.3.1.7-.1.9l-.5.4c.4 1 1.2 1.8 2.2 2.3l.4-.5c.2-.3.6-.3.9-.1l1.3.8c.4.2.4.7.1 1-.6.7-1.4 1-2.2.7-1.9-.7-3.4-2.2-4.1-4.1-.3-.8 0-1.6.2-2.8z" fill="currentColor"/><path d="M13.1 6.1c1.9.2 3.2 1.5 3.4 3.4M13.1 7.8c.9.1 1.5.7 1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>Message on Viber</a>
       <p class="num">Viber: <a href="viber://chat?number=%2B639276252512">+63 927 625 2512</a></p>
       <a class="btn btn-line" href="sms:+639276252512">Send a text message instead</a>
       <p class="small">Viber not opening? Save <b>+63 927 625 2512</b> in your contacts, then message it in Viber.</p>
@@ -365,20 +386,21 @@
   <div class="wrap">
     <p class="foot-brand">Lake-View House <em>Tagaytay</em></p>
     <p>Price and details are subject to owner confirmation and verification. Photos are stills from the property's own video tour.</p>
-    <p class="draft">Draft preview · not public</p>
   </div>
 </footer>
 
 <div class="mcta" id="mcta">
-  <a class="btn btn-viber" href="viber://chat?number=%2B639276252512">Message Violeta on Viber</a>
+  <a class="mcta-main" href="viber://chat?number=%2B639276252512" aria-label="Message Violeta Tizon on Viber, +63 927 625 2512"><span class="mcta-ico"><svg class="vib" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6c-4.9 0-8.4 1.6-8.4 7.5 0 3.3 1.1 5.3 2.9 6.3v3.9l3-2.6c.8.1 1.6.2 2.5.2 4.9 0 8.4-1.6 8.4-7.8 0-5.9-3.5-7.5-8.4-7.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.3 7.3c.3-.3.8-.3 1 .1l.8 1.3c.2.3.1.7-.1.9l-.5.4c.4 1 1.2 1.8 2.2 2.3l.4-.5c.2-.3.6-.3.9-.1l1.3.8c.4.2.4.7.1 1-.6.7-1.4 1-2.2.7-1.9-.7-3.4-2.2-4.1-4.1-.3-.8 0-1.6.2-2.8z" fill="currentColor"/><path d="M13.1 6.1c1.9.2 3.2 1.5 3.4 3.4M13.1 7.8c.9.1 1.5.7 1.6 1.6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span><span class="mcta-txt"><b>Violeta Tizon</b><span>Viber +63 927 625 2512</span></span><span class="mcta-loc">Location on request</span><span class="mcta-btn">Viber inquiry</span></a>
   <a class="mcta-sms" href="sms:+639276252512" aria-label="Send a text message to +63 927 625 2512"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg></a>
 </div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-  <button class="lb-x round" id="lbX" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img class="lb-bg" id="lbBg" alt="" aria-hidden="true">
+  <div class="lb-top"><p class="lb-count" id="lbCount"></p><button class="lb-x round" id="lbX" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <button class="lb-p round" id="lbP" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
   <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
   <button class="lb-n round" id="lbN" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="lb-thumbs" id="lbThumbs"></div>
 </div>
 
 <script src="assets/site.js"></script>
